@@ -1,0 +1,7 @@
+{"timestamp":"2026-02-14T07:04:26.375299","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-02-14T07:04:26.375783","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/branch.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-14T07:04:26.414509","level":"info","event":"Done. Returned value was: c","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-14T07:04:26.414611","level":"info","event":"Branch into c","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-14T07:04:26.414965","level":"info","event":"Following branch {'c'}","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-14T07:04:26.415068","level":"info","event":"Skipping tasks [('d', -1)]","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-14T07:04:26.415281","level":"info","event":"Skipping downstream tasks.","logger":"task"}
